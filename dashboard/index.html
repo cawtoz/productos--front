@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CRUD</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">CRUD</div>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/dashboard/" class="activo">Dashboard</a>
+            <a href="/productos/">Productos</a>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO -->
+    <main>
+        <h2>Dashboard</h2>
+
+        <!-- ESTADÍSTICAS SIMPLES -->
+        <div class="stats">
+            <div class="card">
+                <div class="card-label">Total Productos</div>
+                <div class="card-value" id="total">0</div>
+            </div>
+
+            <div class="card">
+                <div class="card-label">Valor Total</div>
+                <div class="card-value" id="valor">$0</div>
+            </div>
+
+            <div class="card">
+                <div class="card-label">Precio Promedio</div>
+                <div class="card-value" id="promedio">$0</div>
+            </div>
+        </div>
+
+        <!-- PRODUCTOS RECIENTES -->
+        <div class="recent">
+            <h3>Productos en el Sistema</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Precio</th>
+                        <th>Categoría</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <script type="module" src="dashboard.js"></script>
+
+</body>
+</html>
